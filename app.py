@@ -1,7 +1,7 @@
 def get_users():
     return [
         {"id": 1, "name": "Amit"},
-        {"id": 2, "name": "Vishwajeet - Amit Update"}
+        {"id": 2, "name": "Vishwajeet - Updated by Amit and Vishwajeet"}
     ]
 
 
